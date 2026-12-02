@@ -126,6 +126,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 
+
 ## OUTPUT
 ![alt text](../exp6.png)
 
