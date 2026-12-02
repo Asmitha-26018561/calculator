@@ -18,6 +18,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+```
 <html>
     <head>
         <title> CALCULATOR</title>
@@ -123,13 +124,12 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
         </div>
     </body>
 </html>
-
+```
 
 
 
 ## OUTPUT
-![alt text](../exp6.png)
-
+![alt text](<Screenshot 2026-11-23 114555.png>)
 
 ## RESULT
 
